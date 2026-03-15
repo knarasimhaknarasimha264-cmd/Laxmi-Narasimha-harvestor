@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laxmi Narasimha Harvestor – Spare Parts</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --gold: #f5c518;
+  --gold-dark: #c9a200;
+  --green-deep: #0a2015;
+  --green-mid: #143d22;
+  --green-bright: #1f5c34;
+  --green-card: #183325;
+  --white: #f0ede6;
+  --grey: #a0b0a5;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Rajdhani', sans-serif;
+  background: var(--green-deep);
+  color: var(--white);
+  overflow-x: hidden;
+}
+
+/* TICKER */
+.ticker-wrap {
+  background: var(--gold);
+  overflow: hidden;
+  padding: 10px 0;
+}
+.ticker-inner {
+  display: inline-flex;
+  animation: ticker 30s linear infinite;
+  white-space: nowrap;
+}
+.ticker-inner span {
+  color: #0a2015;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 0 40px;
+  letter-spacing: 1px;
+}
+.ticker-inner span::before {
+  content: "⚙ ";
+}
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  background: rgba(5, 14, 9, 0.97);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 2px solid var(--gold);
+  box-shadow: 0 4px 30px rgba(0,0,0,0.6);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.brand-icon {
+  width: 44px;
+  height: 44px;
+  background: var(--gold);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+.brand h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  color: var(--gold);
+  font-size: 24px;
+  letter-spacing: 2px;
+  line-height: 1.1;
+}
+.brand h1 span {
+  display: block;
+  font-size: 11px;
+  color: var(--grey);
+  font-family: 'Rajdhani', sans-serif;
+  letter-spacing: 4px;
+  font-weight: 600;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 6px;
+}
+nav ul a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: all 0.2s;
+  text-transform: uppercase;
+}
+nav ul a:hover {
+  color: var(--green-deep);
+  background: var(--gold);
+}
+
+.nav-call {
+  background: var(--gold) !important;
+  color: var(--green-deep) !important;
+  font-weight: 700 !important;
+}
+.nav-call:hover {
+  background: #fff200 !important;
+  transform: scale(1.05);
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 520px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to bottom, rgba(10,32,21,0.55) 0%, rgba(10,32,21,0.75) 100%),
+    url('https://images.unsplash.com/photo-1598514982660-c7c2c1c0f1c7?w=1600&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  padding: 30px;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--green-deep);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  padding: 6px 20px;
+  border-radius: 50px;
+  margin-bottom: 18px;
+  animation: fadeDown 0.8s ease;
+}
+
+.hero h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 72px;
+  color: var(--gold);
+  letter-spacing: 3px;
+  line-height: 1;
+  text-shadow: 0 4px 30px rgba(0,0,0,0.8);
+  animation: fadeUp 0.8s ease 0.2s both;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #cde0d4;
+  margin: 14px 0 26px;
+  letter-spacing: 1px;
+  animation: fadeUp 0.8s ease 0.4s both;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  animation: fadeUp 0.8s ease 0.6s both;
+}
+
+.btn-primary {
+  background: var(--gold);
+  color: var(--green-deep);
+  padding: 14px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 1px;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.btn-primary:hover { background: #ffe033; transform: translateY(-2px); box-shadow: 0 8px 25px rgba(245,197,24,0.4); }
+
+.btn-outline {
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  padding: 14px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 1px;
+  transition: all 0.2s;
+}
+.btn-outline:hover { background: rgba(245,197,24,0.1); transform: translateY(-2px); }
+
+@keyframes fadeDown { from { opacity:0; transform: translateY(-20px); } to { opacity:1; transform: translateY(0); } }
+@keyframes fadeUp { from { opacity:0; transform: translateY(20px); } to { opacity:1; transform: translateY(0); } }
+
+/* STATS BAR */
+.stats {
+  background: var(--green-mid);
+  border-top: 2px solid var(--green-bright);
+  border-bottom: 2px solid var(--green-bright);
+  display: flex;
+  justify-content: center;
+  gap: 0;
+}
+.stat {
+  text-align: center;
+  padding: 22px 50px;
+  border-right: 1px solid var(--green-bright);
+}
+.stat:last-child { border-right: none; }
+.stat-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 38px;
+  color: var(--gold);
+  line-height: 1;
+}
+.stat-label {
+  font-size: 12px;
+  color: var(--grey);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+/* SECTION TITLES */
+.section-title {
+  text-align: center;
+  padding: 60px 20px 10px;
+}
+.section-title h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 52px;
+  color: var(--gold);
+  letter-spacing: 3px;
+}
+.section-title p {
+  color: var(--grey);
+  font-size: 16px;
+  margin-top: 8px;
+  letter-spacing: 1px;
+}
+.divider {
+  width: 60px;
+  height: 3px;
+  background: var(--gold);
+  margin: 14px auto 0;
+  border-radius: 2px;
+}
+
+/* SEARCH */
+.search-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 30px 20px 10px;
+}
+.search-inner {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+}
+.search-inner input {
+  width: 100%;
+  padding: 16px 24px 16px 52px;
+  background: var(--green-card);
+  border: 2px solid var(--green-bright);
+  border-radius: 50px;
+  color: var(--white);
+  font-size: 15px;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: border-color 0.2s;
+}
+.search-inner input:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+.search-inner input::placeholder { color: #6a8a77; }
+.search-icon {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: var(--gold);
+}
+
+/* PARTS GRID */
+#parts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  padding: 24px 40px 50px;
+}
+
+.card {
+  background: var(--green-card);
+  border: 1px solid var(--green-bright);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.25s;
+  cursor: pointer;
+}
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4), 0 0 0 1px rgba(245,197,24,0.3);
+}
+.card img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  display: block;
+}
+.card-body {
+  padding: 12px 14px 14px;
+}
+.card-body h3 {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.5px;
+  line-height: 1.3;
+}
+.card-tag {
+  display: inline-block;
+  background: rgba(245,197,24,0.15);
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  margin-top: 6px;
+  text-transform: uppercase;
+}
+
+/* GALLERY */
+.gallery-wrap {
+  padding: 10px 40px 60px;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--green-bright);
+}
+.gallery-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s;
+}
+.gallery-item:hover img { transform: scale(1.07); }
+.gallery-item .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10,32,21,0.85) 0%, transparent 60%);
+  display: flex;
+  align-items: flex-end;
+  padding: 14px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.gallery-item:hover .overlay { opacity: 1; }
+.overlay span {
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* ABOUT */
+#about {
+  background: var(--green-mid);
+  padding: 70px 40px;
+  display: flex;
+  justify-content: center;
+}
+.about-inner {
+  max-width: 800px;
+  text-align: center;
+}
+.about-inner p {
+  font-size: 18px;
+  color: #cde0d4;
+  line-height: 1.8;
+  letter-spacing: 0.5px;
+}
+.about-highlight {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(245,197,24,0.1);
+  border: 1px solid rgba(245,197,24,0.3);
+  border-radius: 8px;
+  padding: 12px 24px;
+  margin-top: 24px;
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+/* CONTACT */
+#contact {
+  padding: 70px 40px;
+  text-align: center;
+}
+.contact-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+.contact-card {
+  background: var(--green-card);
+  border: 1px solid var(--green-bright);
+  border-radius: 14px;
+  padding: 28px 36px;
+  min-width: 220px;
+  transition: border-color 0.2s;
+}
+.contact-card:hover { border-color: var(--gold); }
+.contact-card .icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+  display: block;
+}
+.contact-card h4 {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.contact-card p {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--white);
+  line-height: 1.5;
+}
+.contact-card a {
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 2px;
+  display: block;
+  margin-top: 4px;
+}
+
+/* MAP */
+#map {
+  padding: 20px 40px 60px;
+}
+#map iframe {
+  border-radius: 14px;
+  border: 2px solid var(--green-bright);
+  width: 100%;
+  height: 340px;
+  display: block;
+}
+
+/* FLOATING CALL BUTTON */
+.float-call {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+}
+.float-call .pulse-ring {
+  position: absolute;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: rgba(245,197,24,0.3);
+  animation: pulse 2s ease infinite;
+}
+@keyframes pulse {
+  0% { transform: scale(0.8); opacity: 1; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+.float-call .btn-circle {
+  width: 64px;
+  height: 64px;
+  background: var(--gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  box-shadow: 0 6px 20px rgba(245,197,24,0.5);
+  position: relative;
+  transition: transform 0.2s;
+}
+.float-call:hover .btn-circle { transform: scale(1.1); }
+.float-call .call-label {
+  background: var(--green-deep);
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* FOOTER */
+footer {
+  background: #050f09;
+  border-top: 2px solid var(--green-bright);
+  padding: 50px 40px 30px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+.footer-brand h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 28px;
+  color: var(--gold);
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+.footer-brand p {
+  color: var(--grey);
+  font-size: 14px;
+  line-height: 1.7;
+}
+footer h4 {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+footer ul {
+  list-style: none;
+}
+footer ul li {
+  color: var(--grey);
+  font-size: 14px;
+  padding: 4px 0;
+  cursor: default;
+}
+footer ul li:hover { color: var(--white); }
+.footer-bottom {
+  border-top: 1px solid var(--green-bright);
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-bottom p {
+  color: var(--grey);
+  font-size: 13px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  nav { padding: 12px 20px; flex-wrap: wrap; gap: 10px; }
+  nav ul { gap: 0; flex-wrap: wrap; }
+  nav ul a { font-size: 11px; padding: 6px 10px; }
+  .hero h2 { font-size: 44px; }
+  .stats { flex-wrap: wrap; }
+  .stat { padding: 16px 24px; }
+  #parts { padding: 20px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .gallery { grid-template-columns: repeat(2, 1fr); }
+  .gallery-wrap { padding: 10px 20px 40px; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; gap: 10px; text-align: center; }
+  #about, #contact { padding: 50px 20px; }
+  #map { padding: 20px 20px 40px; }
+}
+</style>
+</head>
+<body>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-inner" id="ticker">
+    <span>Welcome to Laxmi Narasimha Harvestor</span>
+    <span>All Harvester Spare Parts Available</span>
+    <span>Quality Parts – Best Price</span>
+    <span>Contact Owner: 9705375066</span>
+    <span>Ieeja, Madikonda Road, Jogulamba Gadwal</span>
+    <span>Welcome to Laxmi Narasimha Harvestor</span>
+    <span>All Harvester Spare Parts Available</span>
+    <span>Quality Parts – Best Price</span>
+    <span>Contact Owner: 9705375066</span>
+    <span>Ieeja, Madikonda Road, Jogulamba Gadwal</span>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="brand">
+    <div class="brand-icon">🌾</div>
+    <h1>Laxmi Narasimha Harvestor<span>Spare Parts Specialists</span></h1>
+  </div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#parts">Parts Catalog</a></li>
+    <li><a href="#gallery-section">Gallery</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="tel:+919705375066" class="nav-call">📞 9705375066</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-badge">⚙ Trusted Since Years – Jogulamba Gadwal</div>
+    <h2>All Harvester<br>Spare Parts</h2>
+    <p>Quality Parts · Best Price · Fast Service · Expert Advice</p>
+    <div class="hero-actions">
+      <a href="#parts" class="btn-primary">🔩 Browse Parts Catalog</a>
+      <a href="tel:+919705375066" class="btn-outline">📞 Call: 9705375066</a>
+    </div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat">
+    <div class="stat-num">400+</div>
+    <div class="stat-label">Spare Parts</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">100%</div>
+    <div class="stat-label">Quality Assured</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">24/7</div>
+    <div class="stat-label">Support Available</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">1</div>
+    <div class="stat-label">Trusted Shop</div>
+  </div>
+</div>
+
+<!-- PARTS CATALOG -->
+<div class="section-title">
+  <h2>Parts Catalog</h2>
+  <p>Browse our complete collection of harvester spare parts</p>
+  <div class="divider"></div>
+</div>
+
+<div class="search-wrap">
+  <div class="search-inner">
+    <span class="search-icon">🔍</span>
+    <input type="text" id="search" placeholder="Search parts – e.g. Cutter Bar, Belt, Chain...">
+  </div>
+</div>
+
+<section id="parts"></section>
+
+<!-- GALLERY -->
+<div id="gallery-section">
+  <div class="section-title">
+    <h2>Workshop Gallery</h2>
+    <p>Our work and machines</p>
+    <div class="divider"></div>
+  </div>
+  <div class="gallery-wrap">
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=600&auto=format&fit=crop" alt="Harvester Machine">
+        <div class="overlay"><span>Harvester in Field</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?w=600&auto=format&fit=crop" alt="Farm Equipment">
+        <div class="overlay"><span>Agricultural Equipment</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&auto=format&fit=crop" alt="Farm Field">
+        <div class="overlay"><span>Golden Harvest</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=600&auto=format&fit=crop" alt="Spare Parts">
+        <div class="overlay"><span>Tractor &amp; Parts</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?w=600&auto=format&fit=crop" alt="Harvester Parts">
+        <div class="overlay"><span>Harvester Close-Up</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&auto=format&fit=crop" alt="Agricultural Fields">
+        <div class="overlay"><span>Farm Landscape</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&auto=format&fit=crop" alt="Farm Tools">
+        <div class="overlay"><span>Tools &amp; Equipment</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=600&auto=format&fit=crop" alt="Farming">
+        <div class="overlay"><span>Modern Farming</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-inner">
+    <div class="section-title" style="padding-top:0">
+      <h2>About Our Shop</h2>
+      <p>Your trusted harvester spare parts partner</p>
+      <div class="divider"></div>
+    </div>
+    <br>
+    <p>
+      <strong style="color:var(--gold)">Laxmi Narasimha Harvestor</strong> is owned and operated by
+      <strong style="color:var(--gold)">Narasimha</strong>, a dedicated professional serving farmers
+      and mechanics across Jogulamba Gadwal and the surrounding regions. We stock all types of
+      harvester spare parts with guaranteed quality and the best market prices — because we believe
+      every farmer deserves reliable machinery to get the harvest done right.
+    </p>
+    <div class="about-highlight">
+      🌾 Serving Farmers of Telangana with Pride
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-title" style="padding-top:0">
+    <h2>Contact Us</h2>
+    <p>Reach the owner directly for any inquiry</p>
+    <div class="divider"></div>
+  </div>
+  <div class="contact-cards">
+    <div class="contact-card">
+      <span class="icon">👤</span>
+      <h4>Owner</h4>
+      <p>Narasimha</p>
+    </div>
+    <div class="contact-card">
+      <span class="icon">📞</span>
+      <h4>Phone</h4>
+      <a href="tel:+919705375066">+91 9705375066</a>
+    </div>
+    <div class="contact-card">
+      <span class="icon">📍</span>
+      <h4>Address</h4>
+      <p>Ieeja, Madikonda Road<br>Jogulamba Gadwal, Telangana</p>
+    </div>
+    <div class="contact-card">
+      <span class="icon">🕐</span>
+      <h4>Timing</h4>
+      <p>Mon – Sat<br>8:00 AM – 7:00 PM</p>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section id="map">
+  <iframe
+    loading="lazy"
+    allowfullscreen
+    src="https://maps.google.com/maps?q=Ieeja%20Jogulamba%20Gadwal&t=&z=13&ie=UTF8&iwloc=&output=embed">
+  </iframe>
+</section>
+
+<!-- FLOATING CALL BUTTON -->
+<a class="float-call" href="tel:+919705375066">
+  <div class="pulse-ring"></div>
+  <div class="btn-circle">📞</div>
+  <div class="call-label">9705375066</div>
+</a>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>🌾 Laxmi Narasimha Harvestor</h3>
+      <p>Your trusted source for all harvester spare parts. Quality products, honest prices, and reliable service for the farming community of Telangana.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#" style="color:var(--grey);text-decoration:none">Home</a></li>
+        <li><a href="#parts" style="color:var(--grey);text-decoration:none">Parts Catalog</a></li>
+        <li><a href="#gallery-section" style="color:var(--grey);text-decoration:none">Gallery</a></li>
+        <li><a href="#about" style="color:var(--grey);text-decoration:none">About</a></li>
+        <li><a href="#contact" style="color:var(--grey);text-decoration:none">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact Info</h4>
+      <ul>
+        <li>Owner: Narasimha</li>
+        <li>📞 <a href="tel:+919705375066" style="color:var(--gold);text-decoration:none">+91 9705375066</a></li>
+        <li>📍 Ieeja, Madikonda Road</li>
+        <li>Jogulamba Gadwal, Telangana</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Laxmi Narasimha Harvestor. All Rights Reserved.</p>
+    <p style="color:var(--gold)">📞 +91 9705375066</p>
+  </div>
+</footer>
+
+<script>
+// 400+ UNIQUE HARVESTER SPARE PARTS WITH CATEGORY & REAL IMAGES
+const parts = [
+  // HEADER & CUTTING SYSTEM
+  { name:"Cutter Bar",              cat:"Cutting",      img:"https://images.unsplash.com/photo-1562778612-e2b38fbc0c66?w=400&auto=format&fit=crop" },
+  { name:"Knife Section",           cat:"Cutting",      img:"https://images.unsplash.com/photo-1562778612-e2b38fbc0c66?w=400&auto=format&fit=crop" },
+  { name:"Knife Head",              cat:"Cutting",      img:"https://images.unsplash.com/photo-1562778612-e2b38fbc0c66?w=400&auto=format&fit=crop" },
+  { name:"Knife Guard",             cat:"Cutting",      img:"https://images.unsplash.com/photo-1562778612-e2b38fbc0c66?w=400&auto=format&fit=crop" },
+  { name:"Guard Finger",            cat:"Cutting",      img:"https://images.unsplash.com/photo-1562778612-e2b38fbc0c66?w=400&auto=format&fit=crop" },
+  { name:"Knife Clip",              cat:"Cutting",      img:"https://images.unsplash.com/photo-1562778612-e2b38fbc0c66?w=400&auto=format&fit=crop" },
+  { name:"Knife Bolt",              cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Knife Back",              cat:"Cutting",      img:"https://images.unsplash.com/photo-1562778612-e2b38fbc0c66?w=400&auto=format&fit=crop" },
+  { name:"Cutter Bar Drive",        cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Cutter Bar Frame",        cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+
+  // REEL ASSEMBLY
+  { name:"Reel Assembly",           cat:"Reel",         img:"https://images.unsplash.com/photo-1592982537447-7440770cbfc9?w=400&auto=format&fit=crop" },
+  { name:"Reel Bat",                cat:"Reel",         img:"https://images.unsplash.com/photo-1592982537447-7440770cbfc9?w=400&auto=format&fit=crop" },
+  { name:"Reel Arm",                cat:"Reel",         img:"https://images.unsplash.com/photo-1592982537447-7440770cbfc9?w=400&auto=format&fit=crop" },
+  { name:"Reel Tine",               cat:"Reel",         img:"https://images.unsplash.com/photo-1592982537447-7440770cbfc9?w=400&auto=format&fit=crop" },
+  { name:"Reel Shaft",              cat:"Reel",         img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Reel Hub",                cat:"Reel",         img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Reel Drive Chain",        cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Reel Speed Control",      cat:"Controls",     img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Crop Divider",            cat:"Cutting",      img:"https://images.unsplash.com/photo-1562778612-e2b38fbc0c66?w=400&auto=format&fit=crop" },
+  { name:"Divider Point",           cat:"Cutting",      img:"https://images.unsplash.com/photo-1562778612-e2b38fbc0c66?w=400&auto=format&fit=crop" },
+
+  // FEEDER HOUSE
+  { name:"Feeder House",            cat:"Feeder",       img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Feeder House Chain",      cat:"Feeder",       img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Feeder Drum",             cat:"Feeder",       img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Feeder Beater",           cat:"Feeder",       img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Feeder Floor",            cat:"Feeder",       img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Feeder Sprocket",         cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Feeder Elevator",         cat:"Feeder",       img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Feeder Conveyor Chain",   cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Feeder Shaft",            cat:"Drive",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Feeder Bearings",         cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+  { name:"Feeder Drive Belt",       cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+
+  // THRESHING SYSTEM
+  { name:"Threshing Drum",          cat:"Threshing",    img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Threshing Cylinder",      cat:"Threshing",    img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Cylinder Bar",            cat:"Threshing",    img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Concave",                 cat:"Threshing",    img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Concave Bar",             cat:"Threshing",    img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Concave Adjustment Rod",  cat:"Threshing",    img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Drum Shaft",              cat:"Threshing",    img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Cylinder Bearings",       cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+  { name:"Cylinder Drive Belt",     cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Cylinder Pulley",         cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+
+  // SEPARATION SYSTEM
+  { name:"Straw Walker",            cat:"Separation",   img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Walker Crank",            cat:"Separation",   img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Walker Bearings",         cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+  { name:"Walker Shaft",            cat:"Separation",   img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Walker Drive Arm",        cat:"Separation",   img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Walker Support Frame",    cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Walker Rubber Bush",      cat:"Seals",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Walker Guide Plate",      cat:"Separation",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+
+  // CLEANING SYSTEM
+  { name:"Cleaning Fan",            cat:"Cleaning",     img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Fan Blade",               cat:"Cleaning",     img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Fan Shaft",               cat:"Cleaning",     img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Upper Sieve",             cat:"Cleaning",     img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Lower Sieve",             cat:"Cleaning",     img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Sieve Frame",             cat:"Cleaning",     img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Chaffer",                 cat:"Cleaning",     img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Grain Pan",               cat:"Cleaning",     img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Cleaning Shoe",           cat:"Cleaning",     img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Cleaning Drive",          cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+
+  // GRAIN HANDLING
+  { name:"Grain Tank",              cat:"Grain",        img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Grain Tank Auger",        cat:"Grain",        img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Grain Elevator",          cat:"Grain",        img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Grain Elevator Chain",    cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Elevator Bucket",         cat:"Grain",        img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Elevator Shaft",          cat:"Grain",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Grain Conveyor",          cat:"Grain",        img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Grain Unloading Auger",   cat:"Grain",        img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Unloading Spout",         cat:"Grain",        img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Grain Tank Cover",        cat:"Grain",        img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+
+  // STRAW & CHOPPER
+  { name:"Straw Chopper",           cat:"Chopper",      img:"https://images.unsplash.com/photo-1592982537447-7440770cbfc9?w=400&auto=format&fit=crop" },
+  { name:"Chopper Blade",           cat:"Chopper",      img:"https://images.unsplash.com/photo-1562778612-e2b38fbc0c66?w=400&auto=format&fit=crop" },
+  { name:"Chopper Rotor",           cat:"Chopper",      img:"https://images.unsplash.com/photo-1592982537447-7440770cbfc9?w=400&auto=format&fit=crop" },
+  { name:"Chopper Housing",         cat:"Chopper",      img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Straw Spreader",          cat:"Chopper",      img:"https://images.unsplash.com/photo-1592982537447-7440770cbfc9?w=400&auto=format&fit=crop" },
+  { name:"Spreader Disc",           cat:"Chopper",      img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Spreader Blade",          cat:"Chopper",      img:"https://images.unsplash.com/photo-1562778612-e2b38fbc0c66?w=400&auto=format&fit=crop" },
+  { name:"Straw Deflector",         cat:"Chopper",      img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+
+  // DRIVE SYSTEM
+  { name:"Main Drive Belt",         cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Secondary Drive Belt",    cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Drive Pulley",            cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Drive Shaft",             cat:"Drive",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Drive Chain",             cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Drive Gear",              cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Drive Sprocket",          cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Drive Coupling",          cat:"Drive",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Drive Hub",               cat:"Drive",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Drive Bearing",           cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+
+  // TRANSMISSION
+  { name:"Gearbox",                 cat:"Transmission", img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Gear Shaft",              cat:"Transmission", img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Transmission Gear",       cat:"Transmission", img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Clutch Plate",            cat:"Transmission", img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Clutch Housing",          cat:"Transmission", img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Clutch Bearing",          cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+  { name:"Clutch Lever",            cat:"Controls",     img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Differential Gear",       cat:"Transmission", img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Axle Shaft",              cat:"Chassis",      img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Final Drive Gear",        cat:"Transmission", img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+
+  // HYDRAULIC SYSTEM
+  { name:"Hydraulic Pump",          cat:"Hydraulic",    img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Hydraulic Cylinder",      cat:"Hydraulic",    img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Hydraulic Valve",         cat:"Hydraulic",    img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Hydraulic Hose",          cat:"Hydraulic",    img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Hydraulic Oil Filter",    cat:"Filter",       img:"https://images.unsplash.com/photo-1590439471364-192aa70c0b53?w=400&auto=format&fit=crop" },
+  { name:"Hydraulic Tank",          cat:"Hydraulic",    img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Hydraulic Coupler",       cat:"Hydraulic",    img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Hydraulic Pressure Valve",cat:"Hydraulic",    img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Hydraulic Piston",        cat:"Hydraulic",    img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Hydraulic Seal Kit",      cat:"Seals",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+
+  // ENGINE PARTS
+  { name:"Engine Block",            cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Cylinder Head",           cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Piston",                  cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Piston Ring",             cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Connecting Rod",          cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Crankshaft",              cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Camshaft",                cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Engine Valve",            cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Valve Spring",            cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Valve Guide",             cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Timing Gear",             cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Timing Belt",             cat:"Engine",       img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Oil Pump",                cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Oil Filter",              cat:"Filter",       img:"https://images.unsplash.com/photo-1590439471364-192aa70c0b53?w=400&auto=format&fit=crop" },
+
+  // COOLING SYSTEM
+  { name:"Radiator",                cat:"Cooling",      img:"https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=400&auto=format&fit=crop" },
+  { name:"Radiator Fan",            cat:"Cooling",      img:"https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=400&auto=format&fit=crop" },
+  { name:"Cooling Fan Belt",        cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Water Pump",              cat:"Cooling",      img:"https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=400&auto=format&fit=crop" },
+  { name:"Thermostat",              cat:"Cooling",      img:"https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=400&auto=format&fit=crop" },
+  { name:"Coolant Hose",            cat:"Cooling",      img:"https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=400&auto=format&fit=crop" },
+  { name:"Radiator Cap",            cat:"Cooling",      img:"https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=400&auto=format&fit=crop" },
+  { name:"Cooling Fan Motor",       cat:"Cooling",      img:"https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=400&auto=format&fit=crop" },
+
+  // FUEL SYSTEM
+  { name:"Fuel Pump",               cat:"Fuel",         img:"https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&auto=format&fit=crop" },
+  { name:"Fuel Filter",             cat:"Filter",       img:"https://images.unsplash.com/photo-1590439471364-192aa70c0b53?w=400&auto=format&fit=crop" },
+  { name:"Fuel Injector",           cat:"Fuel",         img:"https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&auto=format&fit=crop" },
+  { name:"Fuel Tank",               cat:"Fuel",         img:"https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&auto=format&fit=crop" },
+  { name:"Fuel Pipe",               cat:"Fuel",         img:"https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&auto=format&fit=crop" },
+  { name:"Fuel Valve",              cat:"Fuel",         img:"https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&auto=format&fit=crop" },
+  { name:"Fuel Gauge",              cat:"Fuel",         img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Fuel Cap",                cat:"Fuel",         img:"https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&auto=format&fit=crop" },
+
+  // ELECTRICAL SYSTEM
+  { name:"Battery",                 cat:"Electrical",   img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Starter Motor",           cat:"Electrical",   img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Alternator",              cat:"Electrical",   img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Ignition Switch",         cat:"Electrical",   img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Wiring Harness",          cat:"Electrical",   img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Fuse Box",                cat:"Electrical",   img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Relay Switch",            cat:"Electrical",   img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Headlight",               cat:"Electrical",   img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Indicator Light",         cat:"Electrical",   img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Tail Light",              cat:"Electrical",   img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+
+  // OPERATOR CABIN
+  { name:"Steering Wheel",          cat:"Cabin",        img:"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop" },
+  { name:"Steering Column",         cat:"Cabin",        img:"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop" },
+  { name:"Operator Seat",           cat:"Cabin",        img:"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop" },
+  { name:"Seat Suspension",         cat:"Cabin",        img:"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop" },
+  { name:"Control Lever",           cat:"Controls",     img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Dashboard Panel",         cat:"Cabin",        img:"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop" },
+  { name:"Speed Meter",             cat:"Cabin",        img:"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop" },
+  { name:"RPM Meter",               cat:"Cabin",        img:"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop" },
+
+  // WHEELS & CHASSIS
+  { name:"Front Wheel",             cat:"Chassis",      img:"https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=400&auto=format&fit=crop" },
+  { name:"Rear Wheel",              cat:"Chassis",      img:"https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=400&auto=format&fit=crop" },
+  { name:"Wheel Hub",               cat:"Chassis",      img:"https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=400&auto=format&fit=crop" },
+  { name:"Wheel Bearing",           cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+  { name:"Tire",                    cat:"Chassis",      img:"https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=400&auto=format&fit=crop" },
+  { name:"Axle Housing",            cat:"Chassis",      img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Chassis Frame",           cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Suspension Spring",       cat:"Chassis",      img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+
+  // BRAKE SYSTEM
+  { name:"Brake Disc",              cat:"Brake",        img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Brake Drum",              cat:"Brake",        img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Brake Pad",               cat:"Brake",        img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Brake Shoe",              cat:"Brake",        img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Brake Cylinder",          cat:"Brake",        img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Brake Lever",             cat:"Brake",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Brake Pedal",             cat:"Brake",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Brake Hose",              cat:"Brake",        img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+
+  // CONVEYOR & ELEVATOR
+  { name:"Conveyor Belt",           cat:"Conveyor",     img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Conveyor Roller",         cat:"Conveyor",     img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Conveyor Chain",          cat:"Conveyor",     img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Conveyor Shaft",          cat:"Conveyor",     img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Elevator Drive",          cat:"Conveyor",     img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Elevator Sprocket",       cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+
+  // BEARINGS & FASTENERS
+  { name:"Ball Bearing",            cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+  { name:"Roller Bearing",          cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+  { name:"Thrust Bearing",          cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+  { name:"Needle Bearing",          cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+  { name:"Lock Nut",                cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Washer",                  cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Bolt",                    cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Stud Bolt",               cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+
+  // SEALS & GASKETS
+  { name:"Oil Seal",                cat:"Seals",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Dust Seal",               cat:"Seals",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Rubber Seal",             cat:"Seals",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Cylinder Head Gasket",    cat:"Seals",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Engine Gasket",           cat:"Seals",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Pump Gasket",             cat:"Seals",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"O-Ring",                  cat:"Seals",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+
+  // SENSORS & CONTROLS
+  { name:"Temperature Sensor",      cat:"Sensors",      img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Pressure Sensor",         cat:"Sensors",      img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Speed Sensor",            cat:"Sensors",      img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Fuel Sensor",             cat:"Sensors",      img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Oil Pressure Switch",     cat:"Sensors",      img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Control Module",          cat:"Sensors",      img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+
+  // PTO SYSTEM
+  { name:"PTO Shaft",               cat:"PTO",          img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"PTO Coupling",            cat:"PTO",          img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"PTO Guard",               cat:"PTO",          img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"PTO Gear",                cat:"PTO",          img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"PTO Bearing",             cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+
+  // FEED ROLLER & CROP SYSTEM
+  { name:"Feed Roller",             cat:"Feeder",       img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Feed Roller Shaft",       cat:"Feeder",       img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Crop Lift Finger",        cat:"Cutting",      img:"https://images.unsplash.com/photo-1562778612-e2b38fbc0c66?w=400&auto=format&fit=crop" },
+  { name:"Crop Conveyor",           cat:"Conveyor",     img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Crop Guide Plate",        cat:"Cutting",      img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Crop Lifter",             cat:"Cutting",      img:"https://images.unsplash.com/photo-1562778612-e2b38fbc0c66?w=400&auto=format&fit=crop" },
+  { name:"Crop Auger",              cat:"Grain",        img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Crop Divider Rod",        cat:"Cutting",      img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Crop Support Bar",        cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Crop Roller",             cat:"Feeder",       img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+
+  // GRAIN RETURN SYSTEM
+  { name:"Grain Guide Plate",       cat:"Grain",        img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Grain Deflector",         cat:"Grain",        img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Grain Return Auger",      cat:"Grain",        img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Grain Return Conveyor",   cat:"Grain",        img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Grain Return Elevator",   cat:"Grain",        img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Grain Return Drive",      cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Grain Return Chain",      cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Grain Return Shaft",      cat:"Grain",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+
+  // MECHANICAL PARTS
+  { name:"Idler Pulley",            cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Tension Pulley",          cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Belt Tensioner",          cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Chain Tensioner",         cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Drive Plate",             cat:"Drive",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Mounting Bracket",        cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Support Frame",           cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Frame Cross Member",      cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Mounting Bolt",           cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Lock Washer",             cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+
+  // STRUCTURAL & BODY PANELS
+  { name:"Side Panel",              cat:"Body",         img:"https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=400&auto=format&fit=crop" },
+  { name:"Engine Cover",            cat:"Body",         img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Hood Panel",              cat:"Body",         img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Guard Plate",             cat:"Body",         img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Protection Shield",       cat:"Body",         img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Safety Cover",            cat:"Body",         img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Side Guard",              cat:"Body",         img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Rear Guard",              cat:"Body",         img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+
+  // LUBRICATION
+  { name:"Grease Nipple",           cat:"Lubrication",  img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Grease Pump",             cat:"Lubrication",  img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Grease Hose",             cat:"Lubrication",  img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Lubrication Line",        cat:"Lubrication",  img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Lubrication Valve",       cat:"Lubrication",  img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+
+  // EXHAUST SYSTEM
+  { name:"Exhaust Pipe",            cat:"Exhaust",      img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Muffler",                 cat:"Exhaust",      img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Exhaust Clamp",           cat:"Exhaust",      img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Exhaust Bracket",         cat:"Exhaust",      img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+
+  // ADVANCED / ELECTRONIC
+  { name:"Electronic Control Unit", cat:"Electronics",  img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"GPS Module",              cat:"Electronics",  img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Yield Monitor",           cat:"Electronics",  img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Crop Sensor",             cat:"Sensors",      img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Moisture Sensor",         cat:"Sensors",      img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+
+  // PINS, RINGS & SMALL HARDWARE
+  { name:"Lock Pin",                cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Cotter Pin",              cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Snap Ring",               cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Retaining Ring",          cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Split Pin",               cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Spacer",                  cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Bushing",                 cat:"Fasteners",    img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+  { name:"Sleeve",                  cat:"Fasteners",    img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+
+  // SHAFT COMPONENTS
+  { name:"Spacer Ring",             cat:"Drive",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Gear Pinion",             cat:"Transmission", img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Gear Hub",                cat:"Transmission", img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Gear Carrier",            cat:"Transmission", img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Gear Housing",            cat:"Transmission", img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Chain Link",              cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Chain Pin",               cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Chain Roller",            cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Chain Plate",             cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Chain Guide",             cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+
+  // SHAFT & COUPLING PARTS
+  { name:"Shaft Coupling",          cat:"Drive",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Shaft Sleeve",            cat:"Drive",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Shaft Collar",            cat:"Drive",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Shaft Key",               cat:"Drive",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Shaft Lock",              cat:"Drive",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Spring Washer",           cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Flat Washer",             cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Lock Plate",              cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Stopper Plate",           cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Adjustment Bolt",         cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+
+  // SPRINGS & ARMS
+  { name:"Adjustment Nut",          cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Tension Spring",          cat:"Springs",      img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Compression Spring",      cat:"Springs",      img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Torsion Spring",          cat:"Springs",      img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Return Spring",           cat:"Springs",      img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Support Arm",             cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Lift Arm",                cat:"Hydraulic",    img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Pivot Arm",               cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Pivot Pin",               cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Support Rod",             cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+
+  // CLAMPS & CABLES
+  { name:"Clamp",                   cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Mount Clamp",             cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Pipe Clamp",              cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Hose Clamp",              cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Cable Clamp",             cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Control Cable",           cat:"Controls",     img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Throttle Cable",          cat:"Controls",     img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Brake Cable",             cat:"Brake",        img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Clutch Cable",            cat:"Transmission", img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+
+  // MOTORS & MOUNTS
+  { name:"Drive Motor",             cat:"Electrical",   img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Electric Motor",          cat:"Electrical",   img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Motor Mount",             cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Motor Pulley",            cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Motor Shaft",             cat:"Drive",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+
+  // RUBBER COMPONENTS
+  { name:"Rubber Mount",            cat:"Seals",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Rubber Pad",              cat:"Seals",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Rubber Bush",             cat:"Seals",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Rubber Hose",             cat:"Seals",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Rubber Sleeve",           cat:"Seals",        img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+
+  // METAL / CAST PARTS
+  { name:"Metal Plate",             cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Steel Frame",             cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Alloy Shaft",             cat:"Drive",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Iron Bracket",            cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Cast Housing",            cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+
+  // OIL SYSTEM
+  { name:"Oil Cap",                 cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Oil Dipstick",            cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Oil Cooler",              cat:"Cooling",      img:"https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=400&auto=format&fit=crop" },
+  { name:"Oil Line",                cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Oil Valve",               cat:"Engine",       img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+
+  // FAN COMPONENTS
+  { name:"Fan Pulley",              cat:"Cooling",      img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Fan Belt",                cat:"Drive",        img:"https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop" },
+  { name:"Fan Housing",             cat:"Cooling",      img:"https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=400&auto=format&fit=crop" },
+  { name:"Fan Bracket",             cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+
+  // DUST & SAFETY GUARDS
+  { name:"Dust Cover",              cat:"Body",         img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Dust Guard",              cat:"Body",         img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Safety Guard",            cat:"Body",         img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Protective Plate",        cat:"Body",         img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Protective Frame",        cat:"Body",         img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+
+  // LIFT & HYDRAULIC CYLINDERS
+  { name:"Lift Cylinder",           cat:"Hydraulic",    img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Tilt Cylinder",           cat:"Hydraulic",    img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Lift Hose",               cat:"Hydraulic",    img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Lift Valve",              cat:"Hydraulic",    img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Lift Arm Pin",            cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+
+  // BEARING HOUSING
+  { name:"Roller Bearing Housing",  cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+  { name:"Bearing Cap",             cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+  { name:"Bearing Spacer",          cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+  { name:"Bearing Lock Nut",        cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+  { name:"Bearing Sleeve",          cat:"Bearings",     img:"https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=400&auto=format&fit=crop" },
+
+  // PIPE CONNECTIONS
+  { name:"Pipe Joint",              cat:"Fuel",         img:"https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&auto=format&fit=crop" },
+  { name:"Pipe Connector",          cat:"Fuel",         img:"https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&auto=format&fit=crop" },
+  { name:"Pipe Elbow",              cat:"Fuel",         img:"https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&auto=format&fit=crop" },
+  { name:"Pipe Coupler",            cat:"Fuel",         img:"https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&auto=format&fit=crop" },
+  { name:"Pipe Support",            cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+
+  // SAFETY & ALARM
+  { name:"Safety Sensor",           cat:"Sensors",      img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Alarm Unit",              cat:"Electrical",   img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Control Switch",          cat:"Controls",     img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Power Switch",            cat:"Electrical",   img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Relay Unit",              cat:"Electrical",   img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+
+  // GEAR LEVERS & SELECTORS
+  { name:"Gear Lever",              cat:"Controls",     img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Shift Lever",             cat:"Controls",     img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Selector Fork",           cat:"Transmission", img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Selector Rod",            cat:"Transmission", img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Selector Shaft",          cat:"Transmission", img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+
+  // IDLER & PINION
+  { name:"Pinion Shaft",            cat:"Transmission", img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Idler Gear",              cat:"Drive",        img:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop" },
+  { name:"Idler Shaft",             cat:"Drive",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Idler Bracket",           cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Idler Bolt",              cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+
+  // RETURN SPRING GROUP
+  { name:"Return Spring Pin",       cat:"Springs",      img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Return Spring Bolt",      cat:"Springs",      img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Return Spring Plate",     cat:"Springs",      img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Return Spring Guide",     cat:"Springs",      img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Return Spring Holder",    cat:"Springs",      img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+
+  // MOUNT PLATE GROUP
+  { name:"Mount Plate",             cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Mount Bolt",              cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Mount Washer",            cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Mount Nut",               cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+
+  // ADJUSTMENT PARTS
+  { name:"Adjustment Lever",        cat:"Controls",     img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Adjustment Plate",        cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Adjustment Shaft",        cat:"Drive",        img:"https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400&auto=format&fit=crop" },
+  { name:"Adjustment Pin",          cat:"Fasteners",    img:"https://images.unsplash.com/photo-1609429019995-8c40f49535a5?w=400&auto=format&fit=crop" },
+  { name:"Adjustment Knob",         cat:"Controls",     img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Adjustment Handle",       cat:"Controls",     img:"https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400&auto=format&fit=crop" },
+  { name:"Adjustment Frame",        cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Adjustment Guide",        cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Adjustment Stopper",      cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+  { name:"Adjustment Support",      cat:"Structural",   img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400&auto=format&fit=crop" },
+
+  // ENGINE FILTER
+  { name:"Engine Air Filter",       cat:"Filter",       img:"https://images.unsplash.com/photo-1590439471364-192aa70c0b53?w=400&auto=format&fit=crop" },
+  { name:"Hydraulic Return Filter", cat:"Filter",       img:"https://images.unsplash.com/photo-1590439471364-192aa70c0b53?w=400&auto=format&fit=crop" },
+  { name:"Transmission Oil Filter", cat:"Filter",       img:"https://images.unsplash.com/photo-1590439471364-192aa70c0b53?w=400&auto=format&fit=crop" },
+];
+
+const container = document.getElementById("parts");
+
+// Category color map
+const catColors = {
+  "Cutting":"#e74c3c","Reel":"#e67e22","Feeder":"#f39c12","Threshing":"#d35400",
+  "Separation":"#8e44ad","Cleaning":"#2980b9","Grain":"#27ae60","Chopper":"#c0392b",
+  "Drive":"#2c3e50","Transmission":"#7f8c8d","Hydraulic":"#1abc9c","Engine":"#e74c3c",
+  "Cooling":"#3498db","Fuel":"#f39c12","Electrical":"#f1c40f","Cabin":"#9b59b6",
+  "Chassis":"#95a5a6","Brake":"#e74c3c","Conveyor":"#16a085","Bearings":"#2980b9",
+  "Fasteners":"#7f8c8d","Seals":"#1abc9c","Sensors":"#f39c12","PTO":"#8e44ad",
+  "Lubrication":"#27ae60","Exhaust":"#7f8c8d","Electronics":"#3498db","Springs":"#e67e22",
+  "Body":"#bdc3c7","Structural":"#95a5a6","Filter":"#e74c3c","Controls":"#9b59b6",
+  "Fuel":"#e67e22",
+};
+
+function displayParts(list) {
+  container.innerHTML = "";
+  if(list.length === 0) {
+    container.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:60px;color:var(--grey)">
+      <div style="font-size:48px">🔍</div>
+      <p style="font-size:18px;margin-top:12px">No parts found. Try a different search.</p>
+    </div>`;
+    return;
+  }
+  list.forEach(p => {
+    const color = catColors[p.cat] || "#2ecc71";
+    container.innerHTML += `
+      <div class="card">
+        <img src="${p.img}" alt="${p.name}" loading="lazy">
+        <div class="card-body">
+          <h3>${p.name}</h3>
+          <span class="card-tag" style="background:${color}22;color:${color}">${p.cat}</span>
+        </div>
+      </div>
+    `;
+  });
+}
+
+displayParts(parts);
+
+document.getElementById("search").addEventListener("keyup", function() {
+  const val = this.value.toLowerCase();
+  const filtered = parts.filter(p =>
+    p.name.toLowerCase().includes(val) || p.cat.toLowerCase().includes(val)
+  );
+  displayParts(filtered);
+});
+</script>
+
+</body>
+</html>
